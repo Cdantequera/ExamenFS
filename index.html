@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen Interactivo de Desarrollo Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div id="inicio-container" class="text-center">
+            <h1 class="mb-4">Examen de Desarrollo Web</h1>
+            <p class="lead">Pon a prueba tus conocimientos en HTML, CSS y JavaScript.</p>
+            <p>Tendrás <strong>10 minutos</strong> para responder <strong>20 preguntas</strong> de opción múltiple.</p>
+            <button id="btn-iniciar" class="btn">Iniciar Examen</button>
+        </div>
+
+        <div id="examen-container" class="d-none">
+            <div class="examen-header">
+                <h3>Pregunta <span id="numero-pregunta"></span>/20</h3>
+                <div id="temporizador">10:00</div>
+            </div>
+
+            <div class="card">
+                <h5 id="pregunta-texto"></h5>
+                <div id="opciones-container">
+                    </div>
+            </div>
+
+            <div class="examen-footer">
+                <button id="btn-rendirse" class="btn">Rendirse</button>
+                <div class="fs-5">Puntaje: <span id="puntaje" class="fw-bold">0</span></div>
+            </div>
+        </div>
+
+        <div id="final-container" class="text-center d-none">
+            <h2 id="mensaje-final"></h2>
+            <p class="lead">Tu puntaje final es de <strong id="puntaje-final"></strong> puntos.</p>
+            <button id="btn-reiniciar" class="btn">Intentar de Nuevo</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
